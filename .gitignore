@@ -32,3 +32,6 @@ Thumbs.db
 # Benchmark raw results (keep folder & scripts tracked)
 benchmarks/results/*
 !benchmarks/results/.gitkeep
+
+# Runtime logs
+logs/
