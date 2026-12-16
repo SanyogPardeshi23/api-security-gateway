@@ -35,3 +35,8 @@ benchmarks/results/*
 
 # Runtime logs
 /logs/
+/gateway/logs/
+
+# Local dev signing keys (generate at setup, never commit)
+/keys/
+*.pem
