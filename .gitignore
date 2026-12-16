@@ -34,4 +34,4 @@ benchmarks/results/*
 !benchmarks/results/.gitkeep
 
 # Runtime logs
-logs/
+/logs/
