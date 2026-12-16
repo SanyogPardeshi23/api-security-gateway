@@ -4,7 +4,7 @@ A behavior-aware reverse-proxy API security gateway built in Go that detects app
 
 ## Architecture
 
-``````text
+```text
                         +------------------------+
                         |    Hot-Reload Rules    |
                         |  (configs/rules.yaml)  |
@@ -26,3 +26,4 @@ A behavior-aware reverse-proxy API security gateway built in Go that detects app
                      | (Ephemeral |   |   (SIEM    |
                      |   State)   |   |  Alerting) |
                      +------------+   +------------+
+```
